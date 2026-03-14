@@ -17,7 +17,7 @@ import { AiOutlineLike } from 'react-icons/ai';
 import { LuRepeat2 } from 'react-icons/lu';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { FiShare2 } from 'react-icons/fi';
-import CommentList from '../Comments/commentList';
+import CommentList from '../Comments/CommentList';
 import LikesModal from '../Modals/LikesModal';
 import PostProvider from '../../context/PostContext';
 import { likePost } from '../../services/posts.services';
