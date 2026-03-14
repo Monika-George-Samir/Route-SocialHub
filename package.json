@@ -22,7 +22,6 @@
     "react-detect-offline": "^2.4.5",
     "react-dom": "^19.2.0",
     "react-easy-crop": "^5.5.6",
-    "react-helmet-async": "^3.0.0",
     "react-hook-form": "^7.71.1",
     "react-icons": "^5.5.0",
     "react-router-dom": "^7.13.0",
