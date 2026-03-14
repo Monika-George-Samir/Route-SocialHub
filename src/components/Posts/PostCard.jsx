@@ -80,7 +80,6 @@ export default function PostCard({
               body: post.body,
               image: post.image,
             }}
-            // queryKey={queryKey}
             onSuccess={() => setIsEditing(false)}
           />
         ) : (
