@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+// import { Helmet } from 'react-helmet-async';
 import CreatePostForm from '../../components/Posts/CreatePostForm';
 import { LuBookmark, LuNewspaper } from 'react-icons/lu';
 import { MdOutlinePublic } from 'react-icons/md';
@@ -8,13 +8,13 @@ import Suggestions from '../../components/Suggestions/Suggestions';
 export default function Home() {
   return (
     <>
-      <Helmet>
+      {/* <Helmet>
         <title>SocialHub | Home </title>
         <meta
           name="description"
           content="Home Page to be connected to your community"
         />
-      </Helmet>
+      </Helmet> */}
       <div className="mx-auto max-w-325 p-6 xl:p-0">
         <div className="flex flex-col justify-between  xl:flex-row gap-5 xl:pt-6">
           <aside className="xl:sticky xl:top-20 h-fit xl:w-[18rem]">

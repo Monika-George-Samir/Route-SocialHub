@@ -3,7 +3,7 @@ import React, { lazy, Suspense, useContext } from 'react';
 import CreatePostForm from '../../components/Posts/CreatePostForm';
 import { useParams } from 'react-router-dom';
 import { AuthContext } from '../../context/AuthContext';
-import { Helmet } from 'react-helmet-async';
+// import { Helmet } from 'react-helmet-async';
 import ProfileHeader from '../../components/Posts/ProfileHeader';
 import { useQuery } from '@tanstack/react-query';
 import { getProfileInfo } from '../../services/profile.services';
@@ -28,9 +28,9 @@ export default function Profile() {
   
   return (
     <div className="px-6">
-      <Helmet>
+      {/* <Helmet>
         <title>SocialHub | Profile</title>
-      </Helmet>
+      </Helmet> */}
 
       {/* profile info  */}
       <ProfileHeader anyUserInfo={data}/>
