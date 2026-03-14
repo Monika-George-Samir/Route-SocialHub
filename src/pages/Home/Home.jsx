@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import CreatePostForm from '../../components/Posts/CreatePostForm';
 import { LuBookmark, LuNewspaper } from 'react-icons/lu';
 import { MdOutlinePublic } from 'react-icons/md';
