@@ -12,7 +12,7 @@ import {
 } from '../../services/comments.services';
 import { useContext, useState } from 'react';
 import { AuthContext } from '../../context/AuthContext';
-import CommentList from './commentList';
+import CommentList from './CommentList';
 
 
 export default function CommentCard({

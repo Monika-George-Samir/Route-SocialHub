@@ -8,13 +8,7 @@ import Suggestions from '../../components/Suggestions/Suggestions';
 export default function Home() {
   return (
     <>
-      {/* <Helmet>
-        <title>SocialHub | Home </title>
-        <meta
-          name="description"
-          content="Home Page to be connected to your community"
-        />
-      </Helmet> */}
+
       <div className="mx-auto max-w-325 p-6 xl:p-0">
         <div className="flex flex-col justify-between  xl:flex-row gap-5 xl:pt-6">
           <aside className="xl:sticky xl:top-20 h-fit xl:w-[18rem]">

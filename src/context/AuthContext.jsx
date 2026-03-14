@@ -49,6 +49,7 @@ export default function AuthProvider({ children }) {
   const {data:userData} = useQuery({
     queryKey: ['user-posts'],
     queryFn: () => getUserPosts(userId),
+    enabled: !!userId,
     // select: (data) => data?.data.data.user
   });
 

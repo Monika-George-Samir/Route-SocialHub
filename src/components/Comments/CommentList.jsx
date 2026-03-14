@@ -52,7 +52,7 @@ export default function CommentList({
     );
   return (
     <section className={`${parentCommentId ? "ml-8 border-l-2 border-slate-200 pl-2 mt-2" : "border-t border-slate-200 bg-[#f7f8fa] px-4 py-4"}`}>
-     {!parentCommentId&& <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 mx-4">
+     {!parentCommentId && <div className="mb-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 mx-4">
         <div className="flex items-center gap-2">
           <p className="text-sm font-extrabold  tracking-wide text-slate-700">
             Comments
