@@ -22,7 +22,7 @@ import PostProvider from '../../context/PostContext';
 import { likePost } from '../../services/posts.services';
 import { AuthContext } from '../../context/AuthContext';
 import SharePostModal from '../Modals/SharePostModal';
-import CommentList from '../Comments/commentList';
+import CommentList from '../Comments/CommentList';
 
 export default function PostCard({
   post,
